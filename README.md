@@ -1,86 +1,87 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text="/>
+# André Acioli
 
-<h1 style="display: inline-block">Hi there, I'm André Acioli</h1>
+**AI Engineer** &nbsp;·&nbsp; `< Software Developer />`
 
-<h3>Software Engineering Student | Backend & Data | Future AI Specialist</h3>
+### [→ Abrir o portfólio interativo](https://andre-atlas.github.io/portfolio/)
 
-<br/>
-
-<a href="https://www.linkedin.com/in/andr%C3%A9-acioli-129ab8324/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="mailto:andrealveacioli@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+[Portfólio](https://andre-atlas.github.io/portfolio/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/andrealvesacioli) &nbsp;·&nbsp; [Hugging Face](https://huggingface.co/andre-atlas) &nbsp;·&nbsp; [E-mail](mailto:andrealvesacioli@gmail.com)
 
 </div>
 
-<br/>
-<br/>
+---
 
-## 👨‍💻 About Me
+## Sobre
 
-> I am a **Software Engineering student** passionate about building robust systems. Currently, I am bridging the gap between Software Development and Data Science, mastering **Cloud Computing** and **Data Engineering** to build the infrastructure for advanced AI applications.
+Estudante de Engenharia de Software na Universidade Católica de Brasília e residente em Inteligência Artificial no Instituto Eldorado, em parceria com a UnB. Construo e coloco em operação soluções com LLMs: RAG, agentes de IA, quantização e MLOps, sobre uma base de engenharia de software.
 
-<br/>
+## Projetos
 
-<div align="center">
-
-## 🛠️ Technical Arsenal
-
-**Languages & Backend**<br/>
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-<br/>
-
-**Cloud & DevOps**<br/>
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-<br/>
-
-**Data Engineering & Analysis**<br/>
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-</div>
-
-<br/>
-
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<table style="border: none; border-collapse: collapse;">
-  <tr>
-    <td style="border: none; vertical-align: top; padding-right: 20px;">
-      <img src="https://github-readme-stats.vercel.app/api?username=Andre-Atlas&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="General Stats" />
-    </td>
-    <td style="border: none; vertical-align: top;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Andre-Atlas&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Andre-Atlas/SUSANNA-HEALTHCHECK"><img src="https://andre-atlas.github.io/portfolio/img/covers/susanna.webp" alt="SUSANNA" width="100%"></a>
+<h3><a href="https://github.com/Andre-Atlas/SUSANNA-HEALTHCHECK">SUSANNA</a></h3>
+Assistente de saúde pública do DF com RAG, guardrail clínico e LLM local.<br>
+<code>Recall@1 95%</code> <code>237 testes</code> <code>FastAPI</code> <code>MLflow</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Andre-Atlas/edge-ai-quantization"><img src="https://andre-atlas.github.io/portfolio/img/covers/edge-ai.webp" alt="Edge AI & Quantization" width="100%"></a>
+<h3><a href="https://github.com/Andre-Atlas/edge-ai-quantization">Edge AI & Quantization</a></h3>
+Pesquisa e artigo: 5 métodos de quantização pós-treino em LLMs de 0,6 a 4B.<br>
+<code>3,5× menores</code> <code>4 modelos no Hugging Face</code> <code>MLX</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Andre-Atlas/MATRIX"><img src="https://andre-atlas.github.io/portfolio/img/covers/matrix.webp" alt="MATRIX" width="100%"></a>
+<h3><a href="https://github.com/Andre-Atlas/MATRIX">MATRIX</a></h3>
+Plataforma LLMOps: traces, prompts versionados, avaliação e fila de anotação.<br>
+<code>OpenInference</code> <code>FastAPI</code> <code>ClickHouse</code> <code>Next.js</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Andre-Atlas/ATLAS"><img src="https://andre-atlas.github.io/portfolio/img/covers/atlas.webp" alt="ATLAS" width="100%"></a>
+<h3><a href="https://github.com/Andre-Atlas/ATLAS">ATLAS</a></h3>
+Orquestração de agentes de IA e skills para desenvolvimento de software.<br>
+<code>agentes</code> <code>subagentes</code> <code>aprovação humana</code> <code>CLI</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Andre-Atlas/PANDORA"><img src="https://andre-atlas.github.io/portfolio/img/covers/pandora.webp" alt="PANDORA" width="100%"></a>
+<h3><a href="https://github.com/Andre-Atlas/PANDORA">PANDORA</a></h3>
+Agentes de IA para apoiar pessoas endividadas a retomar o controle financeiro.<br>
+<code>em andamento</code> <code>agentes de IA</code> <code>Python</code>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://andre-atlas.github.io/portfolio/">Portfólio</a></h3>
+Todos os projetos, com contexto e demonstrações, em uma página interativa.<br>
+<code>React</code> <code>three.js</code> <code>TypeScript</code>
+<br><br>
+<a href="https://andre-atlas.github.io/portfolio/"><b>andre-atlas.github.io/portfolio →</b></a>
+</td>
+</tr>
 </table>
 
-<br/>
+## Modelos no Hugging Face
 
-<img src="https://streak-stats.demolab.com?user=Andre-Atlas&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+| Modelo | O que é |
+|---|---|
+| [SmolLM3-3B-GPTQ-fp32-4bit-mlx](https://huggingface.co/andre-atlas/SmolLM3-3B-GPTQ-fp32-4bit-mlx) | SmolLM3-3B em 4 bits, retenção de qualidade de 0,963 |
+| [Qwen3-4B-GPTQ-fp32-4bit-mlx](https://huggingface.co/andre-atlas/Qwen3-4B-GPTQ-fp32-4bit-mlx) | Qwen3-4B em 4 bits, retenção de qualidade de 0,958 |
+| [Qwen3-1.7B-GPTQ-fp32-4bit-mlx](https://huggingface.co/andre-atlas/Qwen3-1.7B-GPTQ-fp32-4bit-mlx) | Qwen3-1.7B em 4 bits |
+| [Qwen3-0.6B-GPTQ-fp32-4bit-mlx](https://huggingface.co/andre-atlas/Qwen3-0.6B-GPTQ-fp32-4bit-mlx) | Qwen3-0.6B em 4 bits |
+| [susanna-guardrail-clinico](https://huggingface.co/andre-atlas/susanna-guardrail-clinico) | Classificador de guardrail clínico em português |
 
-<br/>
-<br/>
+## Stack
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
+```text
+IA generativa e LLMs      RAG · agentes de IA · quantização · MLX · llama.cpp · Ollama · ChromaDB
+Machine Learning e MLOps  scikit-learn · XGBoost · TensorFlow/Keras · spaCy · MLflow
+Engenharia de Software    Python · TypeScript · Java · SQL · FastAPI · Next.js/React · Docker · AWS
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+## In English
 
-</div>
+Software Engineering student at Universidade Católica de Brasília and AI resident at Instituto Eldorado, in partnership with UnB. I build and ship LLM solutions: RAG, AI agents, quantization and MLOps. See the [portfolio](https://andre-atlas.github.io/portfolio/), the [models on Hugging Face](https://huggingface.co/andre-atlas) and [LinkedIn](https://www.linkedin.com/in/andrealvesacioli).
